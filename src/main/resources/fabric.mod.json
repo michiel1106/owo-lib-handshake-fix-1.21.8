@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "owo-lib-handshake-fix",
+	"version": "${version}",
+	"name": "OwO-lib-handshake-fix",
+	"description": "Removes the handshake requirement, allowing people that dont have owo lib to join servers that do.",
+	"authors": [
+		"Bikerboys"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/owo-lib-handshake-fix/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"bikerboys.owolibhandshakefix.OwOlibhandshakefix"
+		]
+	},
+	"mixins": [
+		"owo-lib-handshake-fix.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.13.2",
+		"minecraft": ">=1.18",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
